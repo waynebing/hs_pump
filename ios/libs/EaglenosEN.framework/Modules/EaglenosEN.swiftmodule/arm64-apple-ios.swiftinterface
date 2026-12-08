@@ -1,0 +1,256 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
+// swift-module-flags: -target arm64-apple-ios13 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name EaglenosEN
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+import CoreBluetooth
+@_exported import EaglenosCore
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc public enum EgENDataModel : Swift.UInt8, Swift.Codable {
+  case test_model = 0x00
+  case qc_model = 0x01
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.UInt8)
+  #endif
+  public typealias RawValue = Swift.UInt8
+  public var rawValue: Swift.UInt8 {
+    get
+  }
+}
+@objc public enum EgENDataSource : Swift.Int {
+  case realtime = 0
+  case historical
+  case unknown
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.Int)
+  #endif
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@objc @objcMembers open class EgENDeviceTimestamp : ObjectiveC.NSObject {
+  @objc final public let year: Swift.Int
+  @objc final public let month: Swift.Int
+  @objc final public let day: Swift.Int
+  @objc final public let hour: Swift.Int
+  @objc final public let minute: Swift.Int
+  @objc final public let second: Swift.Int
+  @objc public init(year: Swift.Int, month: Swift.Int, day: Swift.Int, hour: Swift.Int, minute: Swift.Int, second: Swift.Int)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public init?(data: Foundation.Data)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public var date: Foundation.Date? {
+    @objc get
+  }
+  #endif
+  @objc deinit
+}
+@objc @objcMembers open class EgENIndicatorReading : ObjectiveC.NSObject {
+  @objc final public let type: EaglenosEN.EgENIndicatorType
+  @objc final public let rawValue: Swift.Double
+  @objc final public let resultValue: Swift.Double
+  @objc final public let unit: EaglenosEN.EgENIndicatorUnit
+  @objc public var mealStatus: EaglenosEN.EgENMealStatus
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(protocolVersion: EaglenosCore.EgEnProtocolVersion?, type: EaglenosEN.EgENIndicatorType, rawValue: Swift.Double, resultValue: Swift.Double, unit: EaglenosEN.EgENIndicatorUnit, mealStatus: EaglenosEN.EgENMealStatus = .unknown)
+  #endif
+  @objc deinit
+}
+extension EaglenosEN.EgENIndicatorReading {
+  @objc dynamic public func getValue() -> Swift.Double
+  @objc dynamic public func getConvertedValue(_ targetUnit: EaglenosEN.EgENIndicatorUnit) -> Swift.Double
+  @objc dynamic public func getFormattedValue() -> Swift.String
+  @objc dynamic public func getFormattedValue(_ targetUnit: EaglenosEN.EgENIndicatorUnit) -> Swift.String
+}
+@objc public enum EgENIndicatorType : Swift.UInt8, Swift.Codable {
+  case cho = 0x01
+  case glucose = 0x02
+  case ketone = 0x03
+  case ua = 0x04
+  case hct = 0x05
+  case hb = 0x06
+  case lactate = 0x07
+  case cre = 0x08
+  case egfr = 0x09
+  case unknown = 0xFF
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.UInt8)
+  #endif
+  public typealias RawValue = Swift.UInt8
+  public var rawValue: Swift.UInt8 {
+    get
+  }
+}
+@objc public enum EgENIndicatorTypeV2 : Swift.UInt8, Swift.Codable {
+  case cho = 0x01
+  case glucose = 0x02
+  case ketone = 0x03
+  case ua = 0x04
+  case hb = 0x05
+  case hct = 0x06
+  case lactate = 0x07
+  case cre = 0x08
+  case unknown = 0xFF
+  public static func convertToPubType(status: EaglenosEN.EgENIndicatorTypeV2) -> EaglenosEN.EgENIndicatorType
+  public static func convertToV2Type(status: EaglenosEN.EgENIndicatorType) -> EaglenosEN.EgENIndicatorTypeV2
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.UInt8)
+  #endif
+  public typealias RawValue = Swift.UInt8
+  public var rawValue: Swift.UInt8 {
+    get
+  }
+}
+@objc public enum EgENIndicatorUnit : Swift.UInt8, Swift.Codable {
+  case mmolL = 0x00
+  case umolL = 0x01
+  case percent = 0x02
+  case gDl = 0x03
+  case gL = 0x04
+  case mlMin173m2 = 0x05
+  case mgdL = 0x06
+  case unknown = 0xFF
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.UInt8)
+  #endif
+  public typealias RawValue = Swift.UInt8
+  public var rawValue: Swift.UInt8 {
+    get
+  }
+}
+@objc public enum EgENMealStatus : Swift.UInt8, Swift.Codable {
+  case beforeMeal
+  case afterMeal
+  case fasting
+  case beforeSleep
+  case ignore
+  case qc
+  case unknown = 0xFF
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.UInt8)
+  #endif
+  public typealias RawValue = Swift.UInt8
+  public var rawValue: Swift.UInt8 {
+    get
+  }
+}
+@objc @objcMembers open class EgEnMeasurementModel : ObjectiveC.NSObject {
+  @objc public var id: Swift.Int
+  @objc public var dataNumber: Swift.Int
+  @objc public var timestamp: EaglenosEN.EgENDeviceTimestamp?
+  @objc public var readings: [EaglenosEN.EgENIndicatorReading]
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public init(id: Swift.Int, dataNumber: Swift.Int, timestamp: EaglenosEN.EgENDeviceTimestamp?, readings: [EaglenosEN.EgENIndicatorReading])
+  #endif
+  @objc deinit
+}
+@objc @objcMembers open class EgENReportData : ObjectiveC.NSObject {
+  @objc final public let deviceId: Swift.String?
+  @objc final public let source: EaglenosEN.EgENDataSource
+  @objc final public let userId: Swift.Int
+  @objc public var startId: Swift.Int
+  @objc public var endId: Swift.Int
+  final public let model: EaglenosEN.EgENDataModel?
+  final public let type: EaglenosEN.EgENIndicatorType?
+  @objc final public let isNewProtocol: Swift.Bool
+  @objc public var measurementData: [EaglenosEN.EgEnMeasurementModel]
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(deviceId: Swift.String?, userId: Swift.Int = 0, source: EaglenosEN.EgENDataSource = .unknown, model: EaglenosEN.EgENDataModel? = nil, type: EaglenosEN.EgENIndicatorType? = nil, isNewProtocol: Swift.Bool = false, startId: Swift.Int = 0, endId: Swift.Int = 0, measurementData: [EaglenosEN.EgEnMeasurementModel])
+  #endif
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @objcMembers final public class EgENDevice : EaglenosCore.EgDevice {
+  @objc final public var protocolVersion: EaglenosCore.EgEnProtocolVersion {
+    @objc get
+  }
+  @objc final public var onActiveReportBlock: ((_ model: EaglenosEN.EgENReportData) -> Swift.Void)?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc override public init(identifier: Swift.String, name: Swift.String?, rssi: Swift.Int, isConnectable: Swift.Bool, services: [Swift.String], manufacturerData: Foundation.Data?, txPowerLevel: Foundation.NSNumber?, serviceData: [Swift.String : Foundation.Data]?, lastSeen: Foundation.Date, _cbPeripheral: CoreBluetooth.CBPeripheral)
+  #endif
+  @objc convenience public init(peripheral: EaglenosCore.EgDevice)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc override final public func parseConnectionCode(from name: Swift.String?) -> Swift.String?
+  #endif
+  @objc override final public func getDeviceType() -> EaglenosCore.EgDeviceType
+  @objc override final public func cleanRequestCache()
+  @objc deinit
+}
+extension EaglenosEN.EgENDevice {
+  @objc override final public func onBeginRequestAfterWrite(_ cmdId: Swift.Int)
+}
+extension EaglenosEN.EgENDevice {
+  @objc override final public func handleNotification(data: Foundation.Data, device: EaglenosCore.EgDevice)
+}
+extension EaglenosEN.EgENDevice {
+  @objc final public func connect(autoReconnect: Swift.Bool = true)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestHardwareVersion(completion: @escaping (Swift.String?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestSoftwareVersion(completion: @escaping (Swift.String?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestDeviceTime(completion: @escaping (Foundation.Date?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func setDeviceTime(_ date: Foundation.Date, completion: @escaping (Swift.Bool, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestSerialNumber(completion: @escaping (Swift.String?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestTotalDataCount(for indicator: EaglenosEN.EgENIndicatorType, model: EaglenosEN.EgENDataModel = .test_model, userId: Swift.Int = 0, completion: @escaping (Swift.Int, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestSpecificIdData(for indicator: EaglenosEN.EgENIndicatorType, id: Swift.Int, model: EaglenosEN.EgENDataModel = .test_model, userId: Swift.Int = 0, completion: @escaping (EaglenosEN.EgENReportData?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestLatestRecord(for indicator: EaglenosEN.EgENIndicatorType, model: EaglenosEN.EgENDataModel = .test_model, userId: Swift.Int = 0, completion: @escaping (EaglenosEN.EgENReportData?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestIdRangeData(for indicator: EaglenosEN.EgENIndicatorType, startId: Swift.Int, endId: Swift.Int, model: EaglenosEN.EgENDataModel = .test_model, userId: Swift.Int = 0, completion: @escaping (EaglenosEN.EgENReportData?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestAllHistoricalData(for indicator: EaglenosEN.EgENIndicatorType, model: EaglenosEN.EgENDataModel = .test_model, userId: Swift.Int = 0, completion: @escaping (EaglenosEN.EgENReportData?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func deleteDataType(_ indicator: EaglenosEN.EgENIndicatorType, model: EaglenosEN.EgENDataModel = .test_model, userId: Swift.Int = 0, completion: @escaping (Swift.Bool, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func deleteAllData(completion: @escaping (Swift.Bool, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+}
+@objc @_inheritsConvenienceInitializers @objcMembers open class EgENUtil : ObjectiveC.NSObject {
+  @objc public static func convertValue(_ value: Swift.Double, type: EaglenosEN.EgENIndicatorType, fromUnit: EaglenosEN.EgENIndicatorUnit, to targetUnit: EaglenosEN.EgENIndicatorUnit) -> Swift.Double
+  @objc override dynamic public init()
+  @objc deinit
+}
+public struct EaglenosENSDK {
+  public static let version: Swift.String
+  public static let name: Swift.String
+  public static let description: Swift.String
+  public static func initialize()
+}
+extension EaglenosEN.EgENDataModel : Swift.Equatable {}
+extension EaglenosEN.EgENDataModel : Swift.Hashable {}
+extension EaglenosEN.EgENDataModel : Swift.RawRepresentable {}
+extension EaglenosEN.EgENDataSource : Swift.Equatable {}
+extension EaglenosEN.EgENDataSource : Swift.Hashable {}
+extension EaglenosEN.EgENDataSource : Swift.RawRepresentable {}
+extension EaglenosEN.EgENIndicatorType : Swift.Equatable {}
+extension EaglenosEN.EgENIndicatorType : Swift.Hashable {}
+extension EaglenosEN.EgENIndicatorType : Swift.RawRepresentable {}
+extension EaglenosEN.EgENIndicatorTypeV2 : Swift.Equatable {}
+extension EaglenosEN.EgENIndicatorTypeV2 : Swift.Hashable {}
+extension EaglenosEN.EgENIndicatorTypeV2 : Swift.RawRepresentable {}
+extension EaglenosEN.EgENIndicatorUnit : Swift.Equatable {}
+extension EaglenosEN.EgENIndicatorUnit : Swift.Hashable {}
+extension EaglenosEN.EgENIndicatorUnit : Swift.RawRepresentable {}
+extension EaglenosEN.EgENMealStatus : Swift.Equatable {}
+extension EaglenosEN.EgENMealStatus : Swift.Hashable {}
+extension EaglenosEN.EgENMealStatus : Swift.RawRepresentable {}

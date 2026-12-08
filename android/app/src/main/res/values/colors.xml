@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="login_btn_bg">#FF0066FF</color>
+    <color name="privacy_text">#FF242424</color>
+    <color name="color_eaedf4">#FFEAEDF4</color>
+</resources>

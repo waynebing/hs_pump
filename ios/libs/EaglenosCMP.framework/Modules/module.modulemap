@@ -1,0 +1,4 @@
+framework module EaglenosCMP {
+  header "EaglenosCMP-Swift.h"
+  requires objc
+}

@@ -1,0 +1,128 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+//    id "com.huawei.agconnect"
+}
+def releaseTime() {
+    return new Date().format("yyyyMMddHHmm", TimeZone.getTimeZone("GMT+8"))
+}
+
+android {
+    namespace = "com.hesi.ecare.ecare_health_flutter"
+    compileSdk = 36
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    android {
+        ndkVersion = "27.0.12077973"
+    }
+
+    defaultConfig {
+        applicationId = "com.hesi.ecare"
+        minSdk = 26
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+
+        ndk {
+            //选择要添加的对应 cpu 类型的 .so 库。
+            abiFilters 'armeabi-v7a','arm64-v8a'
+        }
+
+        //极光推送
+        manifestPlaceholders = [
+                JPUSH_PKGNAME : "com.hesi.ecare",
+                JPUSH_APPKEY : "6efb75ecf94df65e06eb2657",
+                JPUSH_CHANNEL : "90001", //暂时填写默认值.
+                XIAOMI_APPID : "2882303761520431042",
+                XIAOMI_APPKEY : "5472043196042",
+                VIVO_APPID : "105929269",
+                VIVO_APPKEY : "a9c532eb8f63cf55da3edb691b1c31ce",
+                OPPO_APPID : "OP-33590069",
+                OPPO_APPKEY : "OP-978c90d77f8445d491e94ca5b2a2c5ac",
+                OPPO_APPSECRET: "OP-f2f81857bff447b594cdb2a98f46aa3e",
+                HONOR_APPID : "900919932"
+        ]
+    }
+
+    signingConfigs {
+        hesicaresign {
+            keyAlias 'hesicare'
+            keyPassword 'hesicare123'
+            storeFile file('./tools/keystore/hesicarekeystore.jks')
+            storePassword 'hesicare123'
+
+            v1SigningEnabled true
+            v2SigningEnabled true
+        }
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false   //打开混淆
+            zipAlignEnabled false // Zipalign优化
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.hesicaresign
+        }
+        release {
+            minifyEnabled false   //打开混淆
+            zipAlignEnabled false // Zipalign优化
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.hesicaresign
+        }
+    }
+
+    android.applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            if (buildType.name != 'debug') {
+                outputFileName = "AI健康行-" +
+                        buildType.name + "-v"+
+                        defaultConfig.versionName + "-"+
+                        releaseTime() + ".apk"
+            }
+        }
+    }
+
+    packagingOptions{
+        exclude 'META-INF/DEPENDENCIES'
+        exclude 'mozilla/public-suffix-list.txt'
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.aar'])
+
+    api 'com.google.code.gson:gson:2.11.0'
+
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.android.support.constraint:constraint-layout:2.0.4'
+    implementation 'com.geyifeng.immersionbar:immersionbar:3.2.2'
+
+    // 极光核心 SDK（与 jpush_flutter 3.4.5 一致，供 Application / 自定义 Receiver 使用）
+    implementation 'cn.jiguang.sdk:jpush:6.1.0'
+    // 接入小米厂商推送
+    implementation 'cn.jiguang.sdk.plugin:xiaomi:6.0.1'
+    //接入华为推送
+    implementation 'cn.jiguang.sdk.plugin:huawei:6.0.1'
+    //接入vivo推送
+    implementation 'cn.jiguang.sdk.plugin:vivo:6.0.1'
+    //接入oppo推送
+    implementation 'cn.jiguang.sdk.plugin:oppo:6.0.1'
+    //接入荣耀推送
+    implementation 'cn.jiguang.sdk.plugin:honor:6.0.1'
+}

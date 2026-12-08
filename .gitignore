@@ -1,0 +1,73 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+.cursor/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+/pubspec.lock
+/android/build
+/android/.kotlin
+/.vscode
+/android/app/.cxx
+
+# iOS XCFramework编译输出（包含Debug和Release）
+/xcframework/
+
+# Claude编辑器生成的技能文件
+/.claude/
+
+# iOS Cocoapods依赖锁文件
+/ios/Podfile.lock
+
+# iOS Xcode构建缓存
+/ios/build/
+
+# 自动生成的文档（GitNexus会自动生成/更新）
+/CLAUDE.md
+/AGENTS.md
+
+# Superpowers 生成的本地计划文档
+/docs/superpowers/
+
+# 本地 Git 工作树
+/.worktrees/

@@ -1,0 +1,5 @@
+{
+  "_comment": "forceStopOnCriticalAlarm=true 为正式流程：药量耗尽/电量耗尽/设备异常/管路堵塞立即把 APP 收敛到 07。requireInsertHardwareComplete=true 为正式流程：下发 0x11 并等设备 0x16 完成才进 04。当前分支紧急报警暂不进 07；植入已走正式下发。",
+  "forceStopOnCriticalAlarm": false,
+  "requireInsertHardwareComplete": true
+}

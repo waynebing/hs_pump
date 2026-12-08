@@ -1,0 +1,27 @@
+//
+//  PrefixHeader.pch
+//  Runner
+//
+//  Created by 吴晓龙 on 2025/11/28.
+//
+
+#ifndef PrefixHeader_pch
+#define PrefixHeader_pch
+
+#if __has_include(<Flutter/Flutter.h>)
+#import <Flutter/Flutter.h>
+#endif
+#import <MBProgressHUD/MBProgressHUD.h>
+
+#import "AppDelegate.h"
+#import "ECLogger.h"
+#import "ByteUtil.h"
+
+// Include any system framework and library headers here that should be included in all compilation units.
+// You will also need to set the Prefix Header build setting of one or more of your targets to reference this file.
+
+#define SCWeakSelf  __weak __typeof(&*self)weakSelf = self;
+
+#define ECLog(format, ...) [ECLogger log:[NSString stringWithFormat:(format), ##__VA_ARGS__]];
+
+#endif /* PrefixHeader_pch */

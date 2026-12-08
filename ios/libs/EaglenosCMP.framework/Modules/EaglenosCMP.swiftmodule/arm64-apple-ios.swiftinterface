@@ -1,0 +1,248 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
+// swift-module-flags: -target arm64-apple-ios13 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name EaglenosCMP
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+import CommonCrypto
+import CoreBluetooth
+@_exported import EaglenosCore
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc @objcMembers public class EgCmpAlgorithmModel : ObjectiveC.NSObject {
+  @objc public var k1: Swift.Int
+  @objc public var b1: Swift.Int
+  @objc public var t1: Swift.Int
+  @objc public var kv: Swift.Int
+  @objc public var b0: Swift.Int
+  @objc public var tc: Swift.Int
+  @objc public var e1: Swift.Int
+  @objc public var k1Flag: Swift.Int
+  @objc public init(k1: Swift.Int = 0, b1: Swift.Int = 0, t1: Swift.Int = 0, kv: Swift.Int = 0, b0: Swift.Int = 0, tc: Swift.Int = 0, e1: Swift.Int = 0, k1Flag: Swift.Int = 0)
+  @objc convenience public init(data: Foundation.Data)
+  @objc public func toData() -> Foundation.Data
+  @objc override dynamic public var description: Swift.String {
+    @objc get
+  }
+  @objc deinit
+}
+@objc @objcMembers public class EgCmpDeviceStatusModel : ObjectiveC.NSObject {
+  @objc final public let timeOffset: Swift.UInt16
+  @objc final public let firstMeasurementAfterReset: Swift.UInt16
+  @objc final public let resetSource: EaglenosCMP.EgCmpResetSource
+  @objc public init(timeOffset: Swift.UInt16 = 0, firstMeasurementAfterReset: Swift.UInt16 = 0, resetSource: EaglenosCMP.EgCmpResetSource = .none)
+  @objc public init(data: Foundation.Data)
+  @objc public func toData() -> Foundation.Data
+  @objc override dynamic public var description: Swift.String {
+    @objc get
+  }
+  @objc deinit
+}
+@objc @objcMembers public class EgCmpRawResultModel : ObjectiveC.NSObject {
+  @objc public var originalValue: Swift.Double
+  @objc public var timeOffset: Swift.Int
+  @objc public var status: EaglenosCMP.EgCmpMeasurementStatus?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public init(originalValue: Swift.Double, timeOffset: Swift.Int, status: EaglenosCMP.EgCmpMeasurementStatus? = nil)
+  #endif
+  @objc deinit
+}
+@objc @objcMembers public class EgCgmGluResultModel : ObjectiveC.NSObject {
+  @objc public var gluValue: Swift.Double
+  @objc public var timeOffset: Swift.Int
+  @objc public init(gluValue: Swift.Double, timeOffset: Swift.Int)
+  @objc deinit
+}
+@objc @objcMembers public class EgCmpMeasurementStatus : ObjectiveC.NSObject {
+  @objc public var lowBattery: Swift.Bool
+  @objc public var tempTooHigh: Swift.Bool
+  @objc public var tempTooLow: Swift.Bool
+  @objc public var afeAbnormal: Swift.Bool
+  @objc public var currentInvalid: Swift.Bool
+  @objc public var glucoseChangeTooFast: Swift.Bool
+  @objc public init(raw: Swift.UInt8, lowBattery: Swift.Bool, tempTooHigh: Swift.Bool, tempTooLow: Swift.Bool, afeAbnormal: Swift.Bool, currentInvalid: Swift.Bool, glucoseChangeTooFast: Swift.Bool)
+  @objc override dynamic public var description: Swift.String {
+    @objc get
+  }
+  @objc public static func from(byte: Swift.UInt8) -> EaglenosCMP.EgCmpMeasurementStatus
+  @objc deinit
+}
+@objc public enum EgCmpResetSource : Swift.UInt8, Swift.Codable, Swift.CaseIterable {
+  case none = 0x00
+  case hardwareWake = 0x01
+  case batteryWake = 0x02
+  case softwareWake = 0x03
+  case unknown = 0xFF
+  public init(from decoder: any Swift.Decoder) throws
+  public func encode(to encoder: any Swift.Encoder) throws
+  public static func from(_ raw: Swift.UInt8) -> EaglenosCMP.EgCmpResetSource
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.UInt8)
+  #endif
+  public typealias AllCases = [EaglenosCMP.EgCmpResetSource]
+  public typealias RawValue = Swift.UInt8
+  nonisolated public static var allCases: [EaglenosCMP.EgCmpResetSource] {
+    get
+  }
+  public var rawValue: Swift.UInt8 {
+    get
+  }
+}
+@objc @objcMembers public class EgCmpTimeModel : ObjectiveC.NSObject {
+  @objc public var startTime: Foundation.Date
+  @objc public init(startTime: Foundation.Date)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc convenience public init?(data: Foundation.Data)
+  #endif
+  @objc public func toData() -> Foundation.Data
+  @objc deinit
+}
+@objc public enum EgGlucoseTrend : Swift.Int {
+  case stable = 0
+  case rapidRise = 1
+  case rise = 2
+  case decline = 3
+  case rapidDecline = 4
+  case invalidOrHidden = 5
+  public static func fromValue(_ code: Swift.Int) -> EaglenosCMP.EgGlucoseTrend
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.Int)
+  #endif
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@objc @objcMembers public class EgGluTrendResult : ObjectiveC.NSObject {
+  final public let slope: Swift.Double?
+  @objc final public let trendType: EaglenosCMP.EgGlucoseTrend
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(slope: Swift.Double?, trendType: EaglenosCMP.EgGlucoseTrend)
+  #endif
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @objcMembers final public class EgCGMUtil : ObjectiveC.NSObject {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func getGluTrendSlopeAndType(valueList: [Swift.Double]?, completion: @escaping ([EaglenosCMP.EgGluTrendResult]?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func convertGlucoseValues(currentValues: [EaglenosCMP.EgCmpRawResultModel], previousValues: [Swift.Double], preGluValue: Swift.Double, compCoeff: Swift.Double = 1.0, timeIndex: Swift.Int, addition: Swift.String? = nil) -> [EaglenosCMP.EgCgmGluResultModel]?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func getCompCoeff(connCode: Swift.String, completion: @escaping (EaglenosCMP.ApiCompCoeffData, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func getAlgorithmCode(snCode: Swift.String, completion: @escaping (EaglenosCMP.EgCmpAlgorithmModel?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  @objc public static func convertApiDataToAlgorithmCode(_ apiData: EaglenosCMP.ApiAlgorithmData) -> EaglenosCMP.EgCmpAlgorithmModel
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func getConnCode(snCode: Swift.String, completion: @escaping (Swift.String?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc public enum EgCmpOpcode : Swift.UInt8, Swift.Codable {
+  case streamHistoricalData = 0x08
+  case streamRealtimeData = 0x09
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.UInt8)
+  #endif
+  public typealias RawValue = Swift.UInt8
+  public var rawValue: Swift.UInt8 {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers @objcMembers final public class EgCmpDevice : EaglenosCore.EgDevice {
+  @objc final public var serialNumber: Swift.String?
+  @objc final public var needWriteCode: Swift.Bool
+  @objc final public var onActiveReportBlock: ((_ opcode: EaglenosCMP.EgCmpOpcode, _ models: [EaglenosCMP.EgCmpRawResultModel]) -> Swift.Void)?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc override public init(identifier: Swift.String, name: Swift.String?, rssi: Swift.Int, isConnectable: Swift.Bool, services: [Swift.String], manufacturerData: Foundation.Data?, txPowerLevel: Foundation.NSNumber?, serviceData: [Swift.String : Foundation.Data]?, lastSeen: Foundation.Date, _cbPeripheral: CoreBluetooth.CBPeripheral)
+  #endif
+  @objc convenience public init(peripheral: EaglenosCore.EgDevice)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc override final public func parseConnectionCode(from name: Swift.String?) -> Swift.String?
+  #endif
+  @objc override final public func getDeviceType() -> EaglenosCore.EgDeviceType
+  @objc override final public func cleanRequestCache()
+  @objc deinit
+}
+extension EaglenosCMP.EgCmpDevice {
+  @objc override final public func onBeginRequestAfterWrite(_ cmdId: Swift.Int)
+  @objc override final public func onSessionDisconnected()
+  @objc override final public func onSessionCreated(_ session: EaglenosCore.EgBLESession)
+}
+extension EaglenosCMP.EgCmpDevice {
+  @objc override final public func handleNotification(data: Foundation.Data, device: EaglenosCore.EgDevice)
+}
+extension EaglenosCMP.EgCmpDevice {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func connect(sn: Swift.String? = nil, autoReconnect: Swift.Bool = true)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestDeviceStatus(completion: @escaping (EaglenosCMP.EgCmpDeviceStatusModel?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestStartTime(timeZone: Foundation.TimeZone = .current, completion: @escaping (EaglenosCMP.EgCmpTimeModel?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestRuntime(completion: @escaping (Swift.Double, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestMeasurementInterval(completion: @escaping (Swift.Double, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func writeAlgorithmStruct(_ algo: EaglenosCMP.EgCmpAlgorithmModel, completion: @escaping (Swift.Bool, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestAlgorithmStruct(completion: @escaping (EaglenosCMP.EgCmpAlgorithmModel?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestHistoricalData(from offset: Swift.Int, completion: @escaping (Swift.Bool, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func requestFirmwareVersion(completion: @escaping (Swift.String?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func resetDevice(completion: @escaping (Swift.Bool, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func convertGlucoseValues(currentValues: [EaglenosCMP.EgCmpRawResultModel], previousValues: [Swift.Double], preGluValue: Swift.Double, timeIndex: Swift.Int, completion: @escaping ([EaglenosCMP.EgCgmGluResultModel]?, EaglenosCore.EgError?) -> Swift.Void)
+  #endif
+}
+public struct ApiCompCoeffData : Swift.Decodable {
+  public let gluK: Swift.Double
+  public let addition: Swift.String?
+  public init(from decoder: any Swift.Decoder) throws
+}
+@objc @objcMembers public class ApiAlgorithmData : ObjectiveC.NSObject, Swift.Codable {
+  @objc public var connCode: Swift.String
+  @objc public var k1: Swift.Double
+  @objc public var b1: Swift.Double
+  @objc public var t1: Swift.Double
+  @objc public var kv: Swift.Double
+  @objc public var b0: Swift.Double
+  @objc public var tc: Swift.Double
+  @objc public var e1: Swift.Double
+  @objc public var addition: Swift.String
+  @objc public init(k1: Swift.Double = 0.0, b1: Swift.Double = 0.0, t1: Swift.Double = 0.0, kv: Swift.Double = 0.0, b0: Swift.Double = 0.0, tc: Swift.Double = 0.0, e1: Swift.Double = 0.0, connCode: Swift.String = "", addition: Swift.String = "")
+  required public init(from decoder: any Swift.Decoder) throws
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+public struct EaglenosCMPSDK {
+  public static let version: Swift.String
+  public static let name: Swift.String
+  public static let description: Swift.String
+  public static func initialize()
+}
+extension EaglenosCMP.EgCmpResetSource : Swift.Equatable {}
+extension EaglenosCMP.EgCmpResetSource : Swift.Hashable {}
+extension EaglenosCMP.EgCmpResetSource : Swift.RawRepresentable {}
+extension EaglenosCMP.EgGlucoseTrend : Swift.Equatable {}
+extension EaglenosCMP.EgGlucoseTrend : Swift.Hashable {}
+extension EaglenosCMP.EgGlucoseTrend : Swift.RawRepresentable {}
+extension EaglenosCMP.EgCmpOpcode : Swift.Equatable {}
+extension EaglenosCMP.EgCmpOpcode : Swift.Hashable {}
+extension EaglenosCMP.EgCmpOpcode : Swift.RawRepresentable {}

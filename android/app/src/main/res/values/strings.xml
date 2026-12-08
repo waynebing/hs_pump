@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="switch_login_method">其他登录方式 ></string>
+    <string name="custom_toast">已勾选服务条款</string>
+    <string name="privacy_before">登录代表您已阅读并接受</string>
+</resources>

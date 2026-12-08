@@ -1,0 +1,2926 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "frame",
+      "id": "f1i",
+      "x": 0,
+      "y": 0,
+      "name": "01 我的页-关联医院入口",
+      "clip": true,
+      "width": 375,
+      "height": 812,
+      "fill": "#FFFFFF",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "f6",
+          "x": 0,
+          "y": 0,
+          "name": "状态栏",
+          "width": 375,
+          "height": 54,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t1",
+              "x": 24,
+              "y": 14,
+              "name": "时间",
+              "fill": "#000000",
+              "content": "16:08",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "600"
+            },
+            {
+              "type": "icon",
+              "id": "i2",
+              "x": 268,
+              "y": 17,
+              "name": "信号",
+              "width": 19,
+              "height": 19,
+              "icon": "signal-high",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "icon",
+              "id": "i3",
+              "x": 301,
+              "y": 17,
+              "name": "WiFi",
+              "width": 19,
+              "height": 19,
+              "icon": "wifi",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 6,
+              "id": "r4",
+              "x": 335,
+              "y": 17,
+              "name": "电量背景",
+              "fill": "#111111",
+              "width": 31,
+              "height": 18
+            },
+            {
+              "type": "text",
+              "id": "t5",
+              "x": 341,
+              "y": 18,
+              "name": "电量数字",
+              "fill": "#FFFFFF",
+              "content": "69",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fb",
+          "x": 18,
+          "y": 72,
+          "name": "用户信息",
+          "width": 339,
+          "height": 58,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "r7",
+              "x": 0,
+              "y": 10,
+              "name": "头像",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_avatar.png",
+                "mode": "fit"
+              },
+              "width": 38,
+              "height": 38
+            },
+            {
+              "type": "text",
+              "id": "t8",
+              "x": 48,
+              "y": 7,
+              "name": "用户名",
+              "fill": "#000000",
+              "content": "用户5125",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t9",
+              "x": 48,
+              "y": 32,
+              "name": "手机号",
+              "fill": "#666666",
+              "content": "15378535125",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "ra",
+              "x": 278,
+              "y": 16,
+              "name": "二维码入口",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/icon_qr_code.png",
+                "mode": "fit"
+              },
+              "width": 25,
+              "height": 25
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fk",
+          "x": 18,
+          "y": 154,
+          "name": "我的设备区域",
+          "width": 339,
+          "height": 138,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "tc",
+              "x": 0,
+              "y": 10,
+              "name": "我的设备标题",
+              "fill": "#000000",
+              "content": "我的设备",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "rd",
+              "x": 245,
+              "y": 10,
+              "name": "加号",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_add.png",
+                "mode": "fit"
+              },
+              "width": 20,
+              "height": 20
+            },
+            {
+              "type": "text",
+              "id": "te",
+              "x": 271,
+              "y": 10,
+              "name": "绑定设备文字",
+              "fill": "#000000",
+              "content": "绑定设备",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "fj",
+              "x": 0,
+              "y": 48,
+              "name": "设备卡片",
+              "width": 339,
+              "height": 90,
+              "fill": "#F7F7F7",
+              "cornerRadius": 12,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "tf",
+                  "x": 15,
+                  "y": 18,
+                  "name": "设备SN",
+                  "fill": "#000000",
+                  "content": "TEST-CGM-04AE43",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "tg",
+                  "x": 154,
+                  "y": 18,
+                  "name": "设备类型",
+                  "fill": "#666666",
+                  "content": "CGM血糖",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "th",
+                  "x": 15,
+                  "y": 52,
+                  "name": "设备名称",
+                  "fill": "#000000",
+                  "content": "雅培LibreH",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "ri",
+                  "x": 304,
+                  "y": 34,
+                  "name": "删除设备",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/img_delete_device.png",
+                    "mode": "fit"
+                  },
+                  "width": 20,
+                  "height": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f1a",
+          "x": 18,
+          "y": 344,
+          "name": "我的菜单",
+          "width": 339,
+          "height": 270,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "fp",
+              "x": 0,
+              "y": 0,
+              "name": "菜单-关联医院",
+              "width": 339,
+              "height": 54,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "rl",
+                  "x": 0,
+                  "y": 16,
+                  "name": "关联医院图标",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/icon_mine_scan.png",
+                    "mode": "fit"
+                  },
+                  "width": 21,
+                  "height": 21
+                },
+                {
+                  "type": "text",
+                  "id": "tm",
+                  "x": 31,
+                  "y": 17,
+                  "name": "关联医院文字",
+                  "fill": "#000000",
+                  "content": "关联医院",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "rn",
+                  "x": 331,
+                  "y": 20,
+                  "name": "关联医院箭头",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/img_right_arrow.png",
+                    "mode": "fit"
+                  },
+                  "width": 8,
+                  "height": 14
+                },
+                {
+                  "type": "rectangle",
+                  "id": "ro",
+                  "x": 0,
+                  "y": 53,
+                  "name": "关联医院分割线",
+                  "fill": "#ECECEC",
+                  "width": 339,
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fu",
+              "x": 0,
+              "y": 54,
+              "name": "菜单-上传院内",
+              "width": 339,
+              "height": 54,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "rq",
+                  "x": 0,
+                  "y": 16,
+                  "name": "上传院内图标",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/icon_mine_upload.png",
+                    "mode": "fit"
+                  },
+                  "width": 21,
+                  "height": 21
+                },
+                {
+                  "type": "text",
+                  "id": "tr",
+                  "x": 31,
+                  "y": 17,
+                  "name": "上传院内文字",
+                  "fill": "#000000",
+                  "content": "上传院内",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "rs",
+                  "x": 331,
+                  "y": 20,
+                  "name": "上传院内箭头",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/img_right_arrow.png",
+                    "mode": "fit"
+                  },
+                  "width": 8,
+                  "height": 14
+                },
+                {
+                  "type": "rectangle",
+                  "id": "rt",
+                  "x": 0,
+                  "y": 53,
+                  "name": "上传院内分割线",
+                  "fill": "#ECECEC",
+                  "width": 339,
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fz",
+              "x": 0,
+              "y": 108,
+              "name": "菜单-服务协议",
+              "width": 339,
+              "height": 54,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "rv",
+                  "x": 0,
+                  "y": 16,
+                  "name": "服务协议图标",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/icon_mine_services.png",
+                    "mode": "fit"
+                  },
+                  "width": 21,
+                  "height": 21
+                },
+                {
+                  "type": "text",
+                  "id": "tw",
+                  "x": 31,
+                  "y": 17,
+                  "name": "服务协议文字",
+                  "fill": "#000000",
+                  "content": "服务协议",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "rx",
+                  "x": 331,
+                  "y": 20,
+                  "name": "服务协议箭头",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/img_right_arrow.png",
+                    "mode": "fit"
+                  },
+                  "width": 8,
+                  "height": 14
+                },
+                {
+                  "type": "rectangle",
+                  "id": "ry",
+                  "x": 0,
+                  "y": 53,
+                  "name": "服务协议分割线",
+                  "fill": "#ECECEC",
+                  "width": 339,
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f14",
+              "x": 0,
+              "y": 162,
+              "name": "菜单-隐私政策",
+              "width": 339,
+              "height": 54,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "r10",
+                  "x": 0,
+                  "y": 16,
+                  "name": "隐私政策图标",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/icon_mine_policy.png",
+                    "mode": "fit"
+                  },
+                  "width": 21,
+                  "height": 21
+                },
+                {
+                  "type": "text",
+                  "id": "t11",
+                  "x": 31,
+                  "y": 17,
+                  "name": "隐私政策文字",
+                  "fill": "#000000",
+                  "content": "隐私政策",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "r12",
+                  "x": 331,
+                  "y": 20,
+                  "name": "隐私政策箭头",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/img_right_arrow.png",
+                    "mode": "fit"
+                  },
+                  "width": 8,
+                  "height": 14
+                },
+                {
+                  "type": "rectangle",
+                  "id": "r13",
+                  "x": 0,
+                  "y": 53,
+                  "name": "隐私政策分割线",
+                  "fill": "#ECECEC",
+                  "width": 339,
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f19",
+              "x": 0,
+              "y": 216,
+              "name": "菜单-意见与反馈",
+              "width": 339,
+              "height": 54,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "r15",
+                  "x": 0,
+                  "y": 16,
+                  "name": "意见与反馈图标",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/icon_feed_back.png",
+                    "mode": "fit"
+                  },
+                  "width": 21,
+                  "height": 21
+                },
+                {
+                  "type": "text",
+                  "id": "t16",
+                  "x": 31,
+                  "y": 17,
+                  "name": "意见与反馈文字",
+                  "fill": "#000000",
+                  "content": "意见与反馈",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "r17",
+                  "x": 331,
+                  "y": 20,
+                  "name": "意见与反馈箭头",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/img_right_arrow.png",
+                    "mode": "fit"
+                  },
+                  "width": 8,
+                  "height": 14
+                },
+                {
+                  "type": "rectangle",
+                  "id": "r18",
+                  "x": 0,
+                  "y": 53,
+                  "name": "意见与反馈分割线",
+                  "fill": "#ECECEC",
+                  "width": 339,
+                  "height": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f1h",
+          "x": 0,
+          "y": 720,
+          "name": "底部导航",
+          "width": 375,
+          "height": 92,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "r1b",
+              "x": 74,
+              "y": 21,
+              "name": "数据图标",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/data_normal.png",
+                "mode": "fit"
+              },
+              "width": 28,
+              "height": 28
+            },
+            {
+              "type": "text",
+              "id": "t1c",
+              "x": 74,
+              "y": 53,
+              "name": "数据文字",
+              "fill": "#8E8E93",
+              "content": "数据",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "r1d",
+              "x": 170,
+              "y": 17,
+              "name": "AI健康行图标",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/ai_health_normal.png",
+                "mode": "fit"
+              },
+              "width": 34,
+              "height": 28
+            },
+            {
+              "type": "text",
+              "id": "t1e",
+              "x": 159,
+              "y": 53,
+              "name": "AI健康行文字",
+              "fill": "#8E8E93",
+              "content": "AI健康行",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "r1f",
+              "x": 273,
+              "y": 20,
+              "name": "我的图标",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/mine_selected.png",
+                "mode": "fit"
+              },
+              "width": 28,
+              "height": 28
+            },
+            {
+              "type": "text",
+              "id": "t1g",
+              "x": 273,
+              "y": 53,
+              "name": "我的文字",
+              "fill": "#0166FF",
+              "content": "我的",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "f1z",
+      "x": 411,
+      "y": 0,
+      "name": "02 扫一扫与手动添加",
+      "clip": true,
+      "width": 375,
+      "height": 812,
+      "fill": "#0D0F14",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "f1o",
+          "x": 0,
+          "y": 0,
+          "name": "状态栏",
+          "width": 375,
+          "height": 54,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t1j",
+              "x": 24,
+              "y": 14,
+              "name": "时间",
+              "fill": "#FFFFFF",
+              "content": "16:08",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "600"
+            },
+            {
+              "type": "icon",
+              "id": "i1k",
+              "x": 268,
+              "y": 17,
+              "name": "信号",
+              "width": 19,
+              "height": 19,
+              "icon": "signal-high",
+              "library": "lucide",
+              "fill": "#FFFFFF"
+            },
+            {
+              "type": "icon",
+              "id": "i1l",
+              "x": 301,
+              "y": 17,
+              "name": "WiFi",
+              "width": 19,
+              "height": 19,
+              "icon": "wifi",
+              "library": "lucide",
+              "fill": "#FFFFFF"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 6,
+              "id": "r1m",
+              "x": 335,
+              "y": 17,
+              "name": "电量背景",
+              "fill": "rgba(255,255,255,0.24)",
+              "width": 31,
+              "height": 18
+            },
+            {
+              "type": "text",
+              "id": "t1n",
+              "x": 341,
+              "y": 18,
+              "name": "电量数字",
+              "fill": "#FFFFFF",
+              "content": "69",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "scan_nav_refined",
+          "x": 0,
+          "y": 54,
+          "name": "顶部导航",
+          "width": 375,
+          "height": 56,
+          "fill": "#0D0F14",
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "scan_back_refined",
+              "x": 16,
+              "y": 16,
+              "name": "返回",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/camera_back.png",
+                "mode": "fit"
+              },
+              "width": 24,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "scan_title_refined",
+              "x": 147,
+              "y": 14,
+              "name": "标题",
+              "fill": "#FFFFFF",
+              "content": "扫一扫",
+              "lineHeight": 1.25,
+              "textAlign": "center",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 18,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "scan_content_refined",
+          "x": 18,
+          "y": 126,
+          "name": "内容区",
+          "width": 339,
+          "height": 620,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "scan_chip",
+              "x": 47,
+              "y": 0,
+              "name": "提示胶囊",
+              "width": 245,
+              "height": 34,
+              "fill": "rgba(255,255,255,0.08)",
+              "cornerRadius": 17,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "scan_chip_text",
+                  "name": "提示胶囊文案",
+                  "fill": "#FFFFFF",
+                  "content": "请将二维码或条形码放入框内",
+                  "lineHeight": 1.25,
+                  "textAlign": "center",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "scan_subhint",
+              "x": 0,
+              "y": 54,
+              "name": "辅助提示",
+              "fill": "rgba(255,255,255,0.62)",
+              "content": "扫描成功后，将直接进入医院关联流程",
+              "lineHeight": 1.25,
+              "textAlign": "center",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "scan_stage",
+              "x": 36,
+              "y": 102,
+              "name": "扫码框区域",
+              "width": 267,
+              "height": 267,
+              "cornerRadius": 24,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 24,
+                  "id": "scan_stage_bg",
+                  "x": 0,
+                  "y": 0,
+                  "name": "扫码框底",
+                  "fill": "rgba(255,255,255,0.03)",
+                  "width": 267,
+                  "height": 267,
+                  "stroke": "rgba(255,255,255,0.08)",
+                  "strokeWidth": 1
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_frame_tl_h",
+                  "x": 14,
+                  "y": 14,
+                  "name": "左上横角",
+                  "fill": "#6AA5FF",
+                  "width": 34,
+                  "height": 4
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_frame_tl_v",
+                  "x": 14,
+                  "y": 14,
+                  "name": "左上竖角",
+                  "fill": "#6AA5FF",
+                  "width": 4,
+                  "height": 34
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_frame_tr_h",
+                  "x": 219,
+                  "y": 14,
+                  "name": "右上横角",
+                  "fill": "#6AA5FF",
+                  "width": 34,
+                  "height": 4
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_frame_tr_v",
+                  "x": 249,
+                  "y": 14,
+                  "name": "右上竖角",
+                  "fill": "#6AA5FF",
+                  "width": 4,
+                  "height": 34
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_frame_bl_h",
+                  "x": 14,
+                  "y": 249,
+                  "name": "左下横角",
+                  "fill": "#6AA5FF",
+                  "width": 34,
+                  "height": 4
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_frame_bl_v",
+                  "x": 14,
+                  "y": 219,
+                  "name": "左下竖角",
+                  "fill": "#6AA5FF",
+                  "width": 4,
+                  "height": 34
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_frame_br_h",
+                  "x": 219,
+                  "y": 249,
+                  "name": "右下横角",
+                  "fill": "#6AA5FF",
+                  "width": 34,
+                  "height": 4
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_frame_br_v",
+                  "x": 249,
+                  "y": 219,
+                  "name": "右下竖角",
+                  "fill": "#6AA5FF",
+                  "width": 4,
+                  "height": 34
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 4,
+                  "id": "scan_line_glow",
+                  "x": 30,
+                  "y": 128,
+                  "name": "扫码线辉光",
+                  "fill": "rgba(106,165,255,0.18)",
+                  "width": 207,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "scan_line",
+                  "x": 40,
+                  "y": 131,
+                  "name": "扫码线",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 0,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "rgba(106,165,255,0)",
+                        "position": 0
+                      },
+                      {
+                        "color": "#6AA5FF",
+                        "position": 0.5
+                      },
+                      {
+                        "color": "rgba(106,165,255,0)",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "width": 187,
+                  "height": 2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "scan_scope_note",
+              "x": 0,
+              "y": 389,
+              "name": "扫码范围提示",
+              "fill": "rgba(255,255,255,0.46)",
+              "content": "仅支持医院二维码",
+              "lineHeight": 1.25,
+              "textAlign": "center",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "manual_btn_refined",
+              "x": 49,
+              "y": 470,
+              "name": "次级按钮-手动添加",
+              "width": 241,
+              "height": 56,
+              "fill": "rgba(255,255,255,0.16)",
+              "cornerRadius": 28,
+              "stroke": "rgba(255,255,255,0.22)",
+              "strokeWidth": 1,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 16,
+                  "id": "manual_btn_bg_icon",
+                  "x": 69,
+                  "y": 12,
+                  "name": "按钮图标底",
+                  "fill": "rgba(255,255,255,0.18)",
+                  "width": 32,
+                  "height": 32
+                },
+                {
+                  "type": "icon",
+                  "id": "manual_btn_icon",
+                  "x": 76,
+                  "y": 19,
+                  "name": "手动添加图标",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "search",
+                  "library": "lucide",
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "id": "manual_btn_text",
+                  "x": 109,
+                  "y": 17,
+                  "name": "手动添加文案",
+                  "fill": "#FFFFFF",
+                  "content": "手动添加",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "f2v",
+      "x": 822,
+      "y": 0,
+      "name": "03 医院列表与搜索",
+      "clip": true,
+      "width": 375,
+      "height": 812,
+      "fill": "#FFFFFF",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "f25",
+          "x": 0,
+          "y": 0,
+          "name": "状态栏",
+          "width": 375,
+          "height": 54,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t20",
+              "x": 24,
+              "y": 14,
+              "name": "时间",
+              "fill": "#000000",
+              "content": "16:08",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "600"
+            },
+            {
+              "type": "icon",
+              "id": "i21",
+              "x": 268,
+              "y": 17,
+              "name": "信号",
+              "width": 19,
+              "height": 19,
+              "icon": "signal-high",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "icon",
+              "id": "i22",
+              "x": 301,
+              "y": 17,
+              "name": "WiFi",
+              "width": 19,
+              "height": 19,
+              "icon": "wifi",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 6,
+              "id": "r23",
+              "x": 335,
+              "y": 17,
+              "name": "电量背景",
+              "fill": "#111111",
+              "width": 31,
+              "height": 18
+            },
+            {
+              "type": "text",
+              "id": "t24",
+              "x": 341,
+              "y": 18,
+              "name": "电量数字",
+              "fill": "#FFFFFF",
+              "content": "69",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f28",
+          "x": 18,
+          "y": 62,
+          "name": "顶部导航",
+          "width": 339,
+          "height": 44,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "r26",
+              "x": 0,
+              "y": 10,
+              "name": "返回",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/page_back.png",
+                "mode": "fit"
+              },
+              "width": 24,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "t27",
+              "x": 80,
+              "y": 10,
+              "name": "标题",
+              "fill": "#000000",
+              "content": "选择医院",
+              "lineHeight": 1.25,
+              "textAlign": "center",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 18,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f2b",
+          "x": 18,
+          "y": 116,
+          "name": "搜索框",
+          "width": 339,
+          "height": 44,
+          "fill": "#F0F0F0",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "icon",
+              "id": "i29",
+              "x": 14,
+              "y": 12,
+              "name": "搜索图标",
+              "width": 20,
+              "height": 20,
+              "icon": "search",
+              "library": "lucide",
+              "fill": "#9A9A9A"
+            },
+            {
+              "type": "text",
+              "id": "t2a",
+              "x": 44,
+              "y": 13,
+              "name": "搜索提示",
+              "fill": "#9A9A9A",
+              "content": "搜索医院名称",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f2f",
+          "x": 18,
+          "y": 174,
+          "name": "层级步骤",
+          "width": 339,
+          "height": 20,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t2c",
+              "x": 0,
+              "y": 1,
+              "name": "步骤医院",
+              "fill": "#0166FF",
+              "content": "医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t2d",
+              "x": 33,
+              "y": 1,
+              "name": "步骤箭头",
+              "fill": "#B0B0B0",
+              "content": ">",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "t2e",
+              "x": 49,
+              "y": 1,
+              "name": "步骤科室",
+              "fill": "#8E8E93",
+              "content": "科室",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f2i",
+          "x": 18,
+          "y": 206,
+          "name": "医院列表头部",
+          "width": 339,
+          "height": 22,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t2g",
+              "x": 0,
+              "y": 0,
+              "name": "医院列表标题",
+              "fill": "#000000",
+              "content": "医院列表",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t2h",
+              "x": 209,
+              "y": 3,
+              "name": "医院列表提示",
+              "fill": "#8E8E93",
+              "content": "第 1 页 / 上滑加载",
+              "lineHeight": 1.25,
+              "textAlign": "right",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f2m",
+          "x": 18,
+          "y": 242,
+          "name": "医院-上海市第六人民医院",
+          "width": 339,
+          "height": 84,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t2j",
+              "x": 14,
+              "y": 14,
+              "name": "上海市第六人民医院标题",
+              "fill": "#000000",
+              "content": "上海市第六人民医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t2k",
+              "x": 14,
+              "y": 46,
+              "name": "上海市第六人民医院地址",
+              "fill": "#666666",
+              "content": "上海市徐汇区宜山路 600 号",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "r2l",
+              "x": 317,
+              "y": 35,
+              "name": "上海市第六人民医院箭头",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_right_arrow.png",
+                "mode": "fit"
+              },
+              "width": 8,
+              "height": 14
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f2q",
+          "x": 18,
+          "y": 338,
+          "name": "医院-上海市第一人民医院",
+          "width": 339,
+          "height": 84,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t2n",
+              "x": 14,
+              "y": 14,
+              "name": "上海市第一人民医院标题",
+              "fill": "#000000",
+              "content": "上海市第一人民医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t2o",
+              "x": 14,
+              "y": 46,
+              "name": "上海市第一人民医院地址",
+              "fill": "#666666",
+              "content": "上海市虹口区海宁路 100 号",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "r2p",
+              "x": 317,
+              "y": 35,
+              "name": "上海市第一人民医院箭头",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_right_arrow.png",
+                "mode": "fit"
+              },
+              "width": 8,
+              "height": 14
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f2u",
+          "x": 18,
+          "y": 434,
+          "name": "医院-复旦大学附属中山医院",
+          "width": 339,
+          "height": 84,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t2r",
+              "x": 14,
+              "y": 14,
+              "name": "复旦大学附属中山医院标题",
+              "fill": "#000000",
+              "content": "复旦大学附属中山医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t2s",
+              "x": 14,
+              "y": 46,
+              "name": "复旦大学附属中山医院地址",
+              "fill": "#666666",
+              "content": "上海市徐汇区枫林路 180 号",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "r2t",
+              "x": 317,
+              "y": 35,
+              "name": "复旦大学附属中山医院箭头",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_right_arrow.png",
+                "mode": "fit"
+              },
+              "width": 8,
+              "height": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "f3u",
+      "x": 1233,
+      "y": 0,
+      "name": "04 科室列表与搜索",
+      "clip": true,
+      "width": 375,
+      "height": 812,
+      "fill": "#FFFFFF",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "f31",
+          "x": 0,
+          "y": 0,
+          "name": "状态栏",
+          "width": 375,
+          "height": 54,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t2w",
+              "x": 24,
+              "y": 14,
+              "name": "时间",
+              "fill": "#000000",
+              "content": "16:08",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "600"
+            },
+            {
+              "type": "icon",
+              "id": "i2x",
+              "x": 268,
+              "y": 17,
+              "name": "信号",
+              "width": 19,
+              "height": 19,
+              "icon": "signal-high",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "icon",
+              "id": "i2y",
+              "x": 301,
+              "y": 17,
+              "name": "WiFi",
+              "width": 19,
+              "height": 19,
+              "icon": "wifi",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 6,
+              "id": "r2z",
+              "x": 335,
+              "y": 17,
+              "name": "电量背景",
+              "fill": "#111111",
+              "width": 31,
+              "height": 18
+            },
+            {
+              "type": "text",
+              "id": "t30",
+              "x": 341,
+              "y": 18,
+              "name": "电量数字",
+              "fill": "#FFFFFF",
+              "content": "69",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f34",
+          "x": 18,
+          "y": 62,
+          "name": "顶部导航",
+          "width": 339,
+          "height": 44,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "r32",
+              "x": 0,
+              "y": 10,
+              "name": "返回",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/page_back.png",
+                "mode": "fit"
+              },
+              "width": 24,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "t33",
+              "x": 80,
+              "y": 10,
+              "name": "标题",
+              "fill": "#000000",
+              "content": "选择科室",
+              "lineHeight": 1.25,
+              "textAlign": "center",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 18,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f37",
+          "x": 18,
+          "y": 116,
+          "name": "已选医院卡片",
+          "width": 339,
+          "height": 78,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t35",
+              "x": 14,
+              "y": 12,
+              "name": "已选医院标签",
+              "fill": "#0166FF",
+              "content": "已选医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t36",
+              "x": 14,
+              "y": 40,
+              "name": "已选医院名称",
+              "fill": "#000000",
+              "content": "上海市第六人民医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f3a",
+          "x": 18,
+          "y": 208,
+          "name": "搜索框",
+          "width": 339,
+          "height": 44,
+          "fill": "#F0F0F0",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "icon",
+              "id": "i38",
+              "x": 14,
+              "y": 12,
+              "name": "搜索图标",
+              "width": 20,
+              "height": 20,
+              "icon": "search",
+              "library": "lucide",
+              "fill": "#9A9A9A"
+            },
+            {
+              "type": "text",
+              "id": "t39",
+              "x": 44,
+              "y": 13,
+              "name": "搜索提示",
+              "fill": "#9A9A9A",
+              "content": "搜索科室名称",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f3e",
+          "x": 18,
+          "y": 262,
+          "name": "层级步骤",
+          "width": 339,
+          "height": 20,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t3b",
+              "x": 0,
+              "y": 1,
+              "name": "步骤医院",
+              "fill": "#0166FF",
+              "content": "医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t3c",
+              "x": 33,
+              "y": 1,
+              "name": "步骤箭头",
+              "fill": "#B0B0B0",
+              "content": ">",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "t3d",
+              "x": 49,
+              "y": 1,
+              "name": "步骤科室",
+              "fill": "#0166FF",
+              "content": "科室",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f3h",
+          "x": 18,
+          "y": 286,
+          "name": "科室列表头部",
+          "width": 339,
+          "height": 22,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t3f",
+              "x": 0,
+              "y": 0,
+              "name": "科室列表标题",
+              "fill": "#000000",
+              "content": "科室列表",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t3g",
+              "x": 209,
+              "y": 3,
+              "name": "科室列表提示",
+              "fill": "#8E8E93",
+              "content": "第 1 页 / 上滑加载",
+              "lineHeight": 1.25,
+              "textAlign": "right",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f3k",
+          "x": 18,
+          "y": 322,
+          "name": "科室-内分泌科",
+          "width": 339,
+          "height": 60,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t3i",
+              "x": 14,
+              "y": 20,
+              "name": "内分泌科标题",
+              "fill": "#000000",
+              "content": "内分泌科",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "id": "r3j",
+              "x": 317,
+              "y": 23,
+              "name": "内分泌科箭头",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_right_arrow.png",
+                "mode": "fit"
+              },
+              "width": 8,
+              "height": 14
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f3n",
+          "x": 18,
+          "y": 394,
+          "name": "科室-全科医学科",
+          "width": 339,
+          "height": 60,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t3l",
+              "x": 14,
+              "y": 20,
+              "name": "全科医学科标题",
+              "fill": "#000000",
+              "content": "全科医学科",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "id": "r3m",
+              "x": 317,
+              "y": 23,
+              "name": "全科医学科箭头",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_right_arrow.png",
+                "mode": "fit"
+              },
+              "width": 8,
+              "height": 14
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f3q",
+          "x": 18,
+          "y": 466,
+          "name": "科室-营养科",
+          "width": 339,
+          "height": 60,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t3o",
+              "x": 14,
+              "y": 20,
+              "name": "营养科标题",
+              "fill": "#000000",
+              "content": "营养科",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "id": "r3p",
+              "x": 317,
+              "y": 23,
+              "name": "营养科箭头",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_right_arrow.png",
+                "mode": "fit"
+              },
+              "width": 8,
+              "height": 14
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f3t",
+          "x": 18,
+          "y": 538,
+          "name": "科室-心内科",
+          "width": 339,
+          "height": 60,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t3r",
+              "x": 14,
+              "y": 20,
+              "name": "心内科标题",
+              "fill": "#000000",
+              "content": "心内科",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "id": "r3s",
+              "x": 317,
+              "y": 23,
+              "name": "心内科箭头",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/img_right_arrow.png",
+                "mode": "fit"
+              },
+              "width": 8,
+              "height": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "f5d",
+      "x": 1644,
+      "y": 0,
+      "name": "05 科室绑定信息表单",
+      "clip": true,
+      "width": 375,
+      "height": 812,
+      "fill": "#FFFFFF",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "f40",
+          "x": 0,
+          "y": 0,
+          "name": "状态栏",
+          "width": 375,
+          "height": 54,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t3v",
+              "x": 24,
+              "y": 14,
+              "name": "时间",
+              "fill": "#000000",
+              "content": "16:08",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "600"
+            },
+            {
+              "type": "icon",
+              "id": "i3w",
+              "x": 268,
+              "y": 17,
+              "name": "信号",
+              "width": 19,
+              "height": 19,
+              "icon": "signal-high",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "icon",
+              "id": "i3x",
+              "x": 301,
+              "y": 17,
+              "name": "WiFi",
+              "width": 19,
+              "height": 19,
+              "icon": "wifi",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 6,
+              "id": "r3y",
+              "x": 335,
+              "y": 17,
+              "name": "电量背景",
+              "fill": "#111111",
+              "width": 31,
+              "height": 18
+            },
+            {
+              "type": "text",
+              "id": "t3z",
+              "x": 341,
+              "y": 18,
+              "name": "电量数字",
+              "fill": "#FFFFFF",
+              "content": "69",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f43",
+          "x": 18,
+          "y": 62,
+          "name": "顶部导航",
+          "width": 339,
+          "height": 44,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "r41",
+              "x": 0,
+              "y": 10,
+              "name": "返回",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/page_back.png",
+                "mode": "fit"
+              },
+              "width": 24,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "t42",
+              "x": 98,
+              "y": 10,
+              "name": "标题",
+              "fill": "#000000",
+              "content": "关联信息",
+              "lineHeight": 1.25,
+              "textAlign": "center",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 18,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f49",
+          "x": 18,
+          "y": 112,
+          "name": "已选信息卡片",
+          "width": 339,
+          "height": 84,
+          "fill": "#F7F9FC",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t44",
+              "x": 14,
+              "y": 10,
+              "name": "已选信息标签",
+              "fill": "#0166FF",
+              "content": "已选择",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t45",
+              "x": 14,
+              "y": 34,
+              "name": "医院标签",
+              "fill": "#666666",
+              "content": "医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "t46",
+              "x": 50,
+              "y": 32,
+              "name": "医院值",
+              "fill": "#000000",
+              "content": "上海市第六人民医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t47",
+              "x": 14,
+              "y": 58,
+              "name": "科室标签",
+              "fill": "#666666",
+              "content": "科室",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "t48",
+              "x": 50,
+              "y": 56,
+              "name": "科室值",
+              "fill": "#000000",
+              "content": "内分泌科",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f4h",
+          "x": 18,
+          "y": 208,
+          "name": "字段-患者手机号",
+          "width": 339,
+          "height": 64,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t4d",
+              "x": 0,
+              "y": 0,
+              "name": "患者手机号标签",
+              "fill": "#000000",
+              "content": "患者手机号",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t4e",
+              "x": 72,
+              "y": 0,
+              "name": "患者手机号必填",
+              "fill": "#FF4D4F",
+              "content": "*",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "f4g",
+              "x": 0,
+              "y": 22,
+              "name": "患者手机号输入框",
+              "width": 339,
+              "height": 42,
+              "fill": "#F0F0F0",
+              "cornerRadius": 10,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "t4f",
+                  "x": 14,
+                  "y": 11,
+                  "name": "患者手机号占位",
+                  "fill": "#9A9A9A",
+                  "content": "15378535125",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f4l",
+          "x": 18,
+          "y": 280,
+          "name": "字段-患者姓名",
+          "width": 339,
+          "height": 64,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t4i",
+              "x": 0,
+              "y": 0,
+              "name": "患者姓名标签",
+              "fill": "#000000",
+              "content": "患者姓名",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "f4k",
+              "x": 0,
+              "y": 22,
+              "name": "患者姓名输入框",
+              "width": 339,
+              "height": 42,
+              "fill": "#F0F0F0",
+              "cornerRadius": 10,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "t4j",
+                  "x": 14,
+                  "y": 11,
+                  "name": "患者姓名占位",
+                  "fill": "#9A9A9A",
+                  "content": "请输入姓名（选填）",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f4q",
+          "x": 18,
+          "y": 352,
+          "name": "字段-性别",
+          "width": 339,
+          "height": 64,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t4m",
+              "x": 0,
+              "y": 0,
+              "name": "性别标签",
+              "fill": "#000000",
+              "content": "性别",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "f4p",
+              "x": 0,
+              "y": 22,
+              "name": "性别输入框",
+              "width": 339,
+              "height": 42,
+              "fill": "#F0F0F0",
+              "cornerRadius": 10,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "t4n",
+                  "x": 14,
+                  "y": 11,
+                  "name": "性别占位",
+                  "fill": "#9A9A9A",
+                  "content": "请选择性别（选填）",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "r4o",
+                  "x": 309,
+                  "y": 16,
+                  "name": "性别下拉",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../images/right_down_arrow.png",
+                    "mode": "fit"
+                  },
+                  "width": 16,
+                  "height": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f4u",
+          "x": 18,
+          "y": 424,
+          "name": "字段-年龄",
+          "width": 339,
+          "height": 64,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t4r",
+              "x": 0,
+              "y": 0,
+              "name": "年龄标签",
+              "fill": "#000000",
+              "content": "年龄",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "f4t",
+              "x": 0,
+              "y": 22,
+              "name": "年龄输入框",
+              "width": 339,
+              "height": 42,
+              "fill": "#F0F0F0",
+              "cornerRadius": 10,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "t4s",
+                  "x": 14,
+                  "y": 11,
+                  "name": "年龄占位",
+                  "fill": "#9A9A9A",
+                  "content": "请输入年龄（选填）",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f4y",
+          "x": 18,
+          "y": 496,
+          "name": "字段-床号",
+          "width": 339,
+          "height": 64,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t4v",
+              "x": 0,
+              "y": 0,
+              "name": "床号标签",
+              "fill": "#000000",
+              "content": "床号",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "f4x",
+              "x": 0,
+              "y": 22,
+              "name": "床号输入框",
+              "width": 339,
+              "height": 42,
+              "fill": "#F0F0F0",
+              "cornerRadius": 10,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "t4w",
+                  "x": 14,
+                  "y": 11,
+                  "name": "床号占位",
+                  "fill": "#9A9A9A",
+                  "content": "住院患者填写（选填）",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f52",
+          "x": 18,
+          "y": 568,
+          "name": "字段-住院号",
+          "width": 339,
+          "height": 64,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t4z",
+              "x": 0,
+              "y": 0,
+              "name": "住院号标签",
+              "fill": "#000000",
+              "content": "住院号",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "f51",
+              "x": 0,
+              "y": 22,
+              "name": "住院号输入框",
+              "width": 339,
+              "height": 42,
+              "fill": "#F0F0F0",
+              "cornerRadius": 10,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "t50",
+                  "x": 14,
+                  "y": 11,
+                  "name": "住院号占位",
+                  "fill": "#9A9A9A",
+                  "content": "住院患者填写（选填）",
+                  "lineHeight": 1.25,
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f5c",
+          "x": 18,
+          "y": 650,
+          "name": "主按钮-确认关联",
+          "width": 339,
+          "height": 44,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 90,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#6AA5FF",
+                "position": 0
+              },
+              {
+                "color": "#0166FF",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 8,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "t5b",
+              "name": "按钮文字-确认关联",
+              "fill": "#FFFFFF",
+              "content": "确认关联",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "f61",
+      "x": 2055,
+      "y": 0,
+      "name": "06 关联成功",
+      "clip": true,
+      "width": 375,
+      "height": 812,
+      "fill": "#FFFFFF",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "f5j",
+          "x": 0,
+          "y": 0,
+          "name": "状态栏",
+          "width": 375,
+          "height": 54,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t5e",
+              "x": 24,
+              "y": 14,
+              "name": "时间",
+              "fill": "#000000",
+              "content": "16:08",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "600"
+            },
+            {
+              "type": "icon",
+              "id": "i5f",
+              "x": 268,
+              "y": 17,
+              "name": "信号",
+              "width": 19,
+              "height": 19,
+              "icon": "signal-high",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "icon",
+              "id": "i5g",
+              "x": 301,
+              "y": 17,
+              "name": "WiFi",
+              "width": 19,
+              "height": 19,
+              "icon": "wifi",
+              "library": "lucide",
+              "fill": "#000000"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 6,
+              "id": "r5h",
+              "x": 335,
+              "y": 17,
+              "name": "电量背景",
+              "fill": "#111111",
+              "width": 31,
+              "height": 18
+            },
+            {
+              "type": "text",
+              "id": "t5i",
+              "x": 341,
+              "y": 18,
+              "name": "电量数字",
+              "fill": "#FFFFFF",
+              "content": "69",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f5l",
+          "x": 18,
+          "y": 62,
+          "name": "顶部导航",
+          "width": 339,
+          "height": 44,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t5k",
+              "x": 0,
+              "y": 10,
+              "name": "标题",
+              "fill": "#000000",
+              "content": "关联成功",
+              "lineHeight": 1.25,
+              "textAlign": "center",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 18,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f5n",
+          "x": 148,
+          "y": 132,
+          "name": "成功图标背景",
+          "width": 78,
+          "height": 78,
+          "fill": "#EDF5FF",
+          "cornerRadius": 39,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "r5m",
+              "x": 19,
+              "y": 19,
+              "name": "成功图标",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "../../images/icon_bind_success.png",
+                "mode": "fit"
+              },
+              "width": 40,
+              "height": 40
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "t5o",
+          "x": 142,
+          "y": 232,
+          "name": "成功标题",
+          "fill": "#000000",
+          "content": "关联成功",
+          "lineHeight": 1.25,
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 24,
+          "fontWeight": "500"
+        },
+        {
+          "type": "text",
+          "id": "t5p",
+          "x": 38,
+          "y": 276,
+          "name": "成功说明",
+          "fill": "#666666",
+          "content": "已成功绑定上海市第六人民医院内分泌科",
+          "lineHeight": 1.25,
+          "textAlign": "center",
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "f5y",
+          "x": 18,
+          "y": 338,
+          "name": "关联摘要",
+          "width": 339,
+          "height": 148,
+          "fill": "#F7F7F7",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "t5q",
+              "x": 14,
+              "y": 15,
+              "name": "医院名",
+              "fill": "#666666",
+              "content": "医院",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "t5r",
+              "x": 115,
+              "y": 15,
+              "name": "医院值",
+              "fill": "#000000",
+              "content": "上海市第六人民医院",
+              "lineHeight": 1.25,
+              "textAlign": "right",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "id": "r5s",
+              "x": 0,
+              "y": 48,
+              "name": "摘要分割1",
+              "fill": "#ECECEC",
+              "width": 339,
+              "height": 1
+            },
+            {
+              "type": "text",
+              "id": "t5t",
+              "x": 14,
+              "y": 63,
+              "name": "科室名",
+              "fill": "#666666",
+              "content": "科室",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "t5u",
+              "x": 115,
+              "y": 63,
+              "name": "科室值",
+              "fill": "#000000",
+              "content": "内分泌科",
+              "lineHeight": 1.25,
+              "textAlign": "right",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "id": "r5v",
+              "x": 0,
+              "y": 96,
+              "name": "摘要分割2",
+              "fill": "#ECECEC",
+              "width": 339,
+              "height": 1
+            },
+            {
+              "type": "text",
+              "id": "t5w",
+              "x": 14,
+              "y": 111,
+              "name": "手机号名",
+              "fill": "#666666",
+              "content": "手机号",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "t5x",
+              "x": 115,
+              "y": 111,
+              "name": "手机号值",
+              "fill": "#000000",
+              "content": "15378535125",
+              "lineHeight": 1.25,
+              "textAlign": "right",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f60",
+          "x": 18,
+          "y": 638,
+          "name": "主按钮-返回我的",
+          "width": 339,
+          "height": 45,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 90,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#6AA5FF",
+                "position": 0
+              },
+              {
+                "color": "#0166FF",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 8,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "t5z",
+              "name": "按钮文字-返回我的",
+              "fill": "#FFFFFF",
+              "content": "返回我的",
+              "lineHeight": 1.25,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 16,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

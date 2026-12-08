@@ -1,0 +1,4 @@
+framework module EaglenosCore {
+  header "EaglenosCore-Swift.h"
+  requires objc
+}
